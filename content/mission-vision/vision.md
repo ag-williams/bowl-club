@@ -1,1 +1,1 @@
-More info to come in the near future!
+Bowl Club's long-term goals will never be to replace existing food sources. Instead, we want to fill gaps, helping our community in the small ways that are easily overlooked. We're working to optimize our methods in our current state, and hope to find a permanent space at Mines and eventually expand to other universities. The fight against food insecurity is continuous, but small improvements go a very long way.

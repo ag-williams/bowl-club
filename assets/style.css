@@ -201,16 +201,6 @@ main { display: block; }
   font-size: 1.1rem;
 }
 
-/* Hand-drawn thank-you card at the top of the partners page */
-.page-header .thanks-image {
-  display: block;
-  width: min(100%, 320px);   /* portrait card, so cap the width */
-  height: auto;
-  margin: 0 auto 1.5em;      /* centered above the heading */
-  border: 1px solid var(--color-line);
-  border-radius: 3px;
-}
-
 .container {
   max-width: var(--measure);
   margin: 0 auto;
@@ -223,7 +213,8 @@ main { display: block; }
   border-top: 1px solid var(--color-line);
 }
 
-/* Wider version, same overall width as the About us page (Mission & Vision) */
+/* Wider version, same overall width as the About us page
+   (Mission & Vision, Partners, Volunteer) */
 .page-header.wide,
 .container.wide { max-width: 1000px; }
 
@@ -260,6 +251,12 @@ main { display: block; }
 }
 
 .hero-text { min-width: 0; }
+
+/* About us: officer list under the history */
+.officers-title { margin-top: 1.6em; }
+.officers ul { margin: 0; padding: 0; list-style: none; color: var(--color-ink-soft); }
+.officers li + li { margin-top: 0.4em; }
+.officers strong { color: var(--color-ink); }
 
 /* The photo column stretches to the text's height but never makes it taller */
 .hero-photos { position: relative; min-height: 220px; }
@@ -387,6 +384,28 @@ main { display: block; }
 }
 
 .card h3 { margin-bottom: 0.35em; }
+
+/* Partners: boxes on the left (589px at full width), thank-you card on the right */
+.partner-row {
+  display: grid;
+  grid-template-columns: 589fr 320fr;
+  gap: 40px;
+  align-items: start;
+}
+.thanks-image {
+  display: block;
+  width: 100%;
+  max-width: 320px;
+  height: auto;
+  margin: 0 auto;
+  border: 1px solid var(--color-line);
+  border-radius: 3px;
+}
+
+/* Phones: the card drops below the boxes */
+@media (max-width: 720px) {
+  .partner-row { grid-template-columns: minmax(0, 1fr); }
+}
 
 /* ---- Mission and vision, stacked full width ---- */
 .pair {

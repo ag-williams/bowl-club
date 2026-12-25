@@ -44,20 +44,22 @@
 </header>
 
 <main id="main">
-  <div class="page-header">
-    <img class="thanks-image" src="assets/images/thanks_a_bowl_lot.png"
-         alt="Hand-decorated card reading &ldquo;Thanks a bowl lot&rdquo; with a painted bowl of stew"
-         width="450" height="660">
+  <div class="page-header wide">
     <h1>Our partners</h1>
     <!-- Text written in content/partners/intro.md -->
     <div data-content="content/partners/intro.md"></div>
   </div>
 
-  <div class="container">
+  <div class="container wide">
     <section>
       <h2>Community partners</h2>
       <!-- Each "## Heading" in content/partners/list.md becomes one card here -->
-      <div class="card-list" data-content="content/partners/list.md" data-cards="card"></div>
+      <div class="partner-row">
+        <div class="card-list partner-list" data-content="content/partners/list.md" data-cards="card"></div>
+        <img class="thanks-image" src="assets/images/thanks_a_bowl_lot.png"
+             alt="Hand-decorated card reading &ldquo;Thanks a bowl lot&rdquo; with a painted bowl of stew"
+             width="450" height="660">
+      </div>
     </section>
 
     <section>
