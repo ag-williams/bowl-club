@@ -201,6 +201,16 @@ main { display: block; }
   font-size: 1.1rem;
 }
 
+/* Hand-drawn thank-you card at the top of the partners page */
+.page-header .thanks-image {
+  display: block;
+  width: min(100%, 320px);   /* portrait card, so cap the width */
+  height: auto;
+  margin: 0 auto 1.5em;      /* centered above the heading */
+  border: 1px solid var(--color-line);
+  border-radius: 3px;
+}
+
 .container {
   max-width: var(--measure);
   margin: 0 auto;
