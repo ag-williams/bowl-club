@@ -16,7 +16,7 @@ By opening our doors equally to all students, we are working to end the stigma r
 
 Our mission is strongly rooted in sustainability. We are committed to avoiding paper and plastic goods in our cooking and serving. We try to source as many of our ingredients as possible from local farmers and distributors, and we only rescue food that is really in surplus. Colorado's unique water scarcity requires farming to be efficient, so wasted produce hurts our environment on a large scale. Colorado has [no statewide ban on throwing away food waste](https://policyfinder.refed.org/colorado/), and state law [only suggests ways for food businesses to donate](https://leg.colorado.gov/bills/HB25-1166) rather than requiring it.
 
-### Why vegetarian
+### Our food
 
 Our meals are always vegetarian and made without peanuts or tree nuts, allowing us to provide opportunities for students to try foods they might otherwise avoid due to allergy or accessibility concerns. If you have a food allergy, please ask us about ingredients before you eat.
 

@@ -1,0 +1,6 @@
+- **Lindsey Smith**, Senior, Design Engineering
+- **Anna Williams**, Senior, Geophysical Engineering
+- **Soren Larson**, Junior, Electrical Engineering
+- **Lily DeMara**, Junior, Environmental Engineering
+- **Avery Dodson**, Junior, Mechanical Engineering
+- **Cooper Carlson**, M.S. Quantum Engineering
