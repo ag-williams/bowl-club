@@ -213,6 +213,10 @@ main { display: block; }
   border-top: 1px solid var(--color-line);
 }
 
+/* Wider version, same overall width as the About us page (Mission & Vision) */
+.page-header.wide,
+.container.wide { max-width: 1000px; }
+
 /* ---- Hero (home page) ---- */
 .hero {
   max-width: 1000px;
@@ -374,16 +378,20 @@ main { display: block; }
 
 .card h3 { margin-bottom: 0.35em; }
 
-/* ---- Simple two-column list (mission/vision) ---- */
+/* ---- Mission and vision, stacked full width ---- */
 .pair {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: minmax(0, 1fr);
   gap: 2.5em;
 }
 
-@media (max-width: 640px) {
-  .pair { grid-template-columns: 1fr; }
-}
+/* Lists match the surrounding paragraphs, with space between items */
+.pair ol,
+.pair ul { margin: 0 0 1.1em; padding-left: 1.5em; color: var(--color-ink-soft); }
+.pair li + li { margin-top: 0.6em; }
+
+/* Small headings inside the mission text (### in the Markdown file) */
+.pair h3 { font-size: 1.25rem; margin: 1.6em 0 0.4em; }
 
 .pair h2 {
   color: var(--color-accent);
