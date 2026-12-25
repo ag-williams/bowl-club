@@ -6,7 +6,7 @@ Bowl Club's mission is to remedy three problems that affect universities and the
 
 ### One solution for all three
 
-These three problems can help solve each other. Food that would be wasted becomes a free meal, and a free meal gives people a reason to sit down together. We rescue and recover raw ingredients each month from around Mines, Golden, and Denver, then cook our meals in bulk to serve for free to all students. Along the way, we teach techniques in food rescue, food preservation, batch cooking, and community outreach. Our dinners spark productive and insightful conversations about our community, cultivating a community focused on the harmony of togetherness and individual expression.
+These three problems can help solve each other. Food that would be wasted becomes a free meal, and a free meal gives people a reason to sit down together. We rescue and recover raw ingredients each month from around Mines, Golden, and Denver, then cook our meals in bulk to serve for free to all students. Along the way, we teach techniques in food rescue, food preservation, batch cooking, and community outreach. Our dinners spark productive and insightful conversations about our campus, cultivating a community focused on the harmony of togetherness and individual expression.
 
 ### Open to everyone
 
